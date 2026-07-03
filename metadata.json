@@ -1,0 +1,6 @@
+{
+  "name": "Apple Style Todo",
+  "description": "A premium production-ready Todo List application with Apple Design Language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
